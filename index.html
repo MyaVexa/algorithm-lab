@@ -6,7 +6,40 @@
   <meta name="theme-color" content="#8E1637">
   <meta name="description" content="Cherry Lab — آزمایشگاه تعاملی الگوریتم‌ها؛ اجرای 6 الگوریتم، نمایش تصویری مراحل و تحلیل پیچیدگی زمانی و فضایی.">
   <title>Cherry Lab | آزمایشگاه تعاملی الگوریتم‌ها</title>
-  <link rel="stylesheet" href="styles.css?v=cherry-modam-final-1">
+  <link rel="stylesheet" href="styles.css?v=cherry-rtl-fixed-20261222">
+  <!-- Critical RTL heading alignment: also works if a browser has an older stylesheet cached. -->
+  <style>
+    #hero-title {
+      width: 100% !important;
+      max-width: 100% !important;
+      direction: rtl !important;
+      text-align: right !important;
+    }
+    #hero-title > .hero-title-line {
+      display: block !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      direction: rtl !important;
+      text-align: right !important;
+    }
+    #hero-title > .hero-title-line--phrase {
+      display: flex !important;
+      flex-flow: row nowrap !important;
+      justify-content: flex-start !important;
+      align-items: baseline !important;
+      gap: .21em !important;
+      white-space: nowrap;
+    }
+    #hero-title > .hero-title-line--phrase > span {
+      display: inline-block !important;
+      flex: 0 0 auto !important;
+      direction: rtl !important;
+      unicode-bidi: isolate !important;
+    }
+    @media (max-width: 480px) {
+      #hero-title > .hero-title-line--phrase { gap: .13em !important; }
+    }
+  </style>
 </head>
 <body>
   <div class="announcement">
