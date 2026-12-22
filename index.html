@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8E1637">
+  <meta name="description" content="Cherry Lab — آزمایشگاه تعاملی الگوریتم‌ها؛ اجرای ۶ الگوریتم، نمایش تصویری مراحل و تحلیل پیچیدگی زمانی و فضایی.">
+  <title>Cherry Lab | آزمایشگاه تعاملی الگوریتم‌ها</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">
+    <div class="container announcement-inner">
+      <span class="announcement-right"><span class="live-dot"></span> نسل جدید یادگیری الگوریتم‌ها، بصری و تعاملی</span>
+      <span class="announcement-left" dir="ltr">CHERRY LAB <span class="sep">/</span> INTERACTIVE EDITION 2026</span>
+    </div>
+  </div>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Cherry Lab، بازگشت به بالای صفحه">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M25 21c-3-7-1-12 6-16M25 21c5-7 12-9 17-8" stroke="#fff2e4" stroke-width="2.5" stroke-linecap="round"/><path d="M31 7c5-3 9-1 11 4-5 1-9 0-11-4Z" fill="#E5B894"/><circle cx="16" cy="30" r="10" fill="#fff2e4"/><circle cx="31" cy="32" r="10" fill="#F1B5B7"/><path d="M25 21c-5 0-8 2-9 7M25 21c2 5 5 8 6 11" stroke="#fff2e4" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+        <span class="brand-text"><strong dir="ltr">CHERRY<span>LAB.</span></strong><small>استودیوی الگوریتم‌ها</small></span>
+      </a>
+      <nav class="site-links" aria-label="منوی اصلی">
+        <a href="#algorithms">الگوریتم‌ها</a>
+        <a href="#workspace">محیط آزمایش</a>
+        <a href="#how-it-works">راهنمای کار</a>
+      </nav>
+      <a class="nav-cta" href="#algorithms">شروع کن <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="kicker"><span class="kicker-star">✦</span> یک آزمایشگاه، بی‌نهایت کشف</span>
+          <h1 id="hero-title">الگوریتم‌ها رو<br><span class="ink-highlight">فقط نخون،</span> <span class="hero-em">ببین!</span></h1>
+          <p>از یک آرایه ساده تا پیدا کردن کوتاه‌ترین مسیر؛ اینجا می‌تونی منطق هر الگوریتم رو با داده‌های خودت، لحظه‌به‌لحظه تجربه کنی.</p>
+          <div class="hero-actions"><a class="hero-btn" href="#algorithms">بزن بریم سراغ الگوریتم‌ها <span aria-hidden="true">↗</span></a><span class="hero-action-note">بدون نصب و ثبت‌نام <span class="tiny-check">✓</span></span></div>
+          <div class="hero-stats"><div><strong>۰۶</strong><span>الگوریتم کاربردی</span></div><i></i><div><strong>۱۰۰٪</strong><span>نمایش مرحله‌ای</span></div><i></i><div><strong>∞</strong><span>ورودی دلخواه</span></div></div>
+        </div>
+        <div class="hero-art" aria-label="تصویر تزئینی از نمایش گرافیکی مرتب‌سازی الگوریتم‌ها">
+          <div class="hero-grid"></div>
+          <div class="art-heading"><span>VISUAL THINKING</span><span class="art-heading-dot">● LIVE</span></div>
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-label art-label-top"><span class="mini-light"></span> STEP BY STEP <strong>↗</strong></div>
+          <div class="art-graph"><div class="graph-guide"></div><div class="graph-bars" aria-hidden="true"><i style="--h:39%;--d:0s"></i><i style="--h:71%;--d:.15s"></i><i style="--h:47%;--d:.3s"></i><i style="--h:87%;--d:.45s"></i><i style="--h:62%;--d:.6s"></i><i style="--h:100%;--d:.75s"></i><i style="--h:77%;--d:.9s"></i></div></div>
+          <div class="art-label art-label-bottom"><small>TIME COMPLEXITY</small><strong>O(n log n)</strong></div>
+          <div class="art-bottom"><span>01 / 06 — SORTING</span><span>EXPLORE THE LOGIC ↗</span></div>
+          <div class="art-corner">✳</div>
+        </div>
+      </section>
+
+      <section class="how-strip" id="how-it-works" aria-label="مراحل استفاده از برنامه">
+        <span class="how-intro">فقط سه قدم <span>تا کشف الگوریتم</span></span>
+        <div class="how-item"><span class="how-count">۰۱</span><span>انتخاب الگوریتم</span></div>
+        <span class="how-arrow" aria-hidden="true">←</span>
+        <div class="how-item"><span class="how-count">۰۲</span><span>ورود اطلاعات</span></div>
+        <span class="how-arrow" aria-hidden="true">←</span>
+        <div class="how-item"><span class="how-count">۰۳</span><span>تماشای اجرا</span></div>
+      </section>
+
+      <section class="algorithm-section" id="algorithms" aria-labelledby="algorithm-title">
+        <div class="section-overline"><span>01</span><span class="section-stroke"></span><span>ALGORITHM COLLECTION</span></div>
+        <div class="section-head"><div><h2 id="algorithm-title">کدوم الگوریتم رو <em>کشف کنیم؟</em></h2><p>یکی از شش الگوریتم رو انتخاب کن؛ کنترل آزمایش دست خودته.</p></div><span class="catalogue-count" dir="ltr"><b>06</b> / ALGORITHMS</span></div>
+        <nav class="tabs" aria-label="انتخاب الگوریتم">
+          <button type="button" class="tab active" data-algo="insertion" aria-pressed="true"><span class="tab-top"><span class="tab-num">01 / 06</span><span class="tab-arrow">↗</span></span><span class="tab-symbol">↥</span><span class="tab-label">مرتب‌سازی درجی</span><span class="tab-sub">INSERTION SORT</span></button>
+          <button type="button" class="tab" data-algo="quick" aria-pressed="false"><span class="tab-top"><span class="tab-num">02 / 06</span><span class="tab-arrow">↗</span></span><span class="tab-symbol">⇄</span><span class="tab-label">مرتب‌سازی سریع</span><span class="tab-sub">QUICK SORT</span></button>
+          <button type="button" class="tab" data-algo="tsp" aria-pressed="false"><span class="tab-top"><span class="tab-num">03 / 06</span><span class="tab-arrow">↗</span></span><span class="tab-symbol">◎</span><span class="tab-label">فروشنده دوره‌گرد</span><span class="tab-sub">TRAVELING SALESMAN</span></button>
+          <button type="button" class="tab" data-algo="bellman" aria-pressed="false"><span class="tab-top"><span class="tab-num">04 / 06</span><span class="tab-arrow">↗</span></span><span class="tab-symbol">⌁</span><span class="tab-label">بلمن–فورد</span><span class="tab-sub">BELLMAN–FORD</span></button>
+          <button type="button" class="tab" data-algo="knapsack" aria-pressed="false"><span class="tab-top"><span class="tab-num">05 / 06</span><span class="tab-arrow">↗</span></span><span class="tab-symbol">▣</span><span class="tab-label">کوله‌پشتی صفر و یک</span><span class="tab-sub">0/1 KNAPSACK</span></button>
+          <button type="button" class="tab" data-algo="huffman" aria-pressed="false"><span class="tab-top"><span class="tab-num">06 / 06</span><span class="tab-arrow">↗</span></span><span class="tab-symbol">⌘</span><span class="tab-label">کدگذاری هافمن</span><span class="tab-sub">HUFFMAN CODING</span></button>
+        </nav>
+      </section>
+
+      <section class="lab-section" id="workspace" aria-labelledby="workspace-title">
+        <div class="section-overline"><span>02</span><span class="section-stroke"></span><span>YOUR WORKSPACE</span></div>
+        <div class="section-head lab-head"><div><h2 id="workspace-title">آزمایشگاه <em>تو</em></h2><p>داده‌ها رو تغییر بده و بذار الگوریتم جلوی چشمت اجرا بشه.</p></div><span class="workspace-charm">✳ <span>LET'S EXPERIMENT</span></span></div>
+        <div class="workspace">
+          <aside class="panel aside" aria-label="تنظیمات الگوریتم">
+            <div class="panel-eyebrow"><span class="panel-eyebrow-dot"></span> CONTROL CENTER <span class="input-code">01 / INPUT</span></div>
+            <h2 class="panel-title" id="algoName">مرتب‌سازی درجی</h2>
+            <p class="desc" id="algoDesc">هر عنصر را در جای درستِ بخش مرتب‌شده قرار می‌دهد.</p>
+            <div class="field-divider"><span>اطلاعات ورودی</span><span class="field-divider-line"></span></div>
+            <div id="input-insertion" class="input-panel"><div class="field"><label for="insertion-numbers">آرایه اعداد</label><textarea id="insertion-numbers" rows="3" spellcheck="false">8, 3, 5, 1, 9, 2</textarea><span class="hint">اعداد را با ویرگول یا فاصله جدا کن؛ حداکثر ۳۰ عدد.</span></div></div>
+            <div id="input-quick" class="input-panel hidden"><div class="field"><label for="quick-numbers">آرایه اعداد</label><textarea id="quick-numbers" rows="3" spellcheck="false">10, 7, 8, 9, 1, 5</textarea><span class="hint">محور (Pivot) در این پیاده‌سازی، آخرین عنصر هر زیرآرایه است.</span></div></div>
+            <div id="input-tsp" class="input-panel hidden"><div class="field"><label for="tsp-matrix">ماتریس هزینه یا فاصله</label><textarea id="tsp-matrix" rows="6" spellcheck="false">0 10 15 20
+10 0 35 25
+15 35 0 30
+20 25 30 0</textarea><span class="hint">هر سطر یک شهر و هر ستون مقصد آن است؛ ۳ تا ۸ شهر. شهرها A، B، ... هستند. برای مسیر ناموجود x بگذار.</span></div></div>
+            <div id="input-bellman" class="input-panel hidden"><div class="twocol"><div class="field"><label for="bellman-n">تعداد رأس‌ها</label><input id="bellman-n" type="number" min="2" max="12" value="5"></div><div class="field"><label for="bellman-source">رأس مبدأ</label><input id="bellman-source" type="number" min="0" value="0"></div></div><div class="field"><label for="bellman-edges">یال‌ها (مبدأ، مقصد، وزن)</label><textarea id="bellman-edges" rows="8" spellcheck="false">0 1 6
+0 2 7
+1 2 8
+1 3 5
+1 4 -4
+2 3 -3
+2 4 9
+3 1 -2
+4 0 2
+4 3 7</textarea><span class="hint">هر خط یک یال جهت‌دار. شماره رأس‌ها از ۰ شروع می‌شود. وزن منفی مجاز است.</span></div></div>
+            <div id="input-knapsack" class="input-panel hidden"><div class="field"><label for="knapsack-cap">ظرفیت کوله‌پشتی</label><input id="knapsack-cap" type="number" min="0" max="40" value="8"><span class="hint">ظرفیت باید عدد صحیح نامنفی و حداکثر ۴۰ باشد.</span></div><div class="field"><label for="knapsack-items">کالاها (وزن، ارزش)</label><textarea id="knapsack-items" rows="5" spellcheck="false">2 3
+3 4
+4 5
+5 8</textarea><span class="hint">هر خط: وزن و سپس ارزش یک کالا. حداکثر ۱۲ کالا؛ هر کالا یا برداشته می‌شود یا نه.</span></div></div>
+            <div id="input-huffman" class="input-panel hidden"><div class="field"><label for="huffman-text">متن برای فشرده‌سازی</label><textarea id="huffman-text" rows="5" spellcheck="false" class="rtl-input">برنامه نویسی خیلی جذابه</textarea><span class="hint">تکرار هر نویسه به‌عنوان بسامد محاسبه می‌شود؛ حداکثر ۱۶۰ نویسه و ۲۵ نویسه متفاوت.</span></div></div>
+            <div class="aside-actions"><button type="button" class="btn primary" id="runBtn"><span class="run-icon">▶</span> اجرای الگوریتم <span class="btn-tail">↗</span></button><button type="button" class="btn secondary" id="exampleBtn">↻ بازگردانی مثال</button><button type="button" class="btn secondary" id="downloadBtn" disabled>↓ دانلود مراحل</button></div>
+            <section class="info-card" aria-label="تحلیل پیچیدگی"><div class="info-head"><h3 class="info-title">تحلیل پیچیدگی</h3><span dir="ltr">BIG-O NOTATION</span></div><div class="metrics" id="metrics"></div><p class="complexity-note" id="complexityNote"></p></section>
+          </aside>
+          <section class="panel main-output" aria-label="مراحل و نتیجه اجرا">
+            <div class="output-head"><div class="output-title"><span class="output-icon" aria-hidden="true">✳</span><div><span class="panel-eyebrow">VISUAL SIMULATOR <span class="code-separator">/</span> 02</span><h2>شبیه‌ساز اجرا</h2></div></div><span class="pill" id="status"><span class="pill-dot"></span>آماده اجرا</span></div>
+            <div id="errorBox" class="error" role="alert"></div>
+            <div class="placeholder" id="placeholder"><div class="placeholder-content"><span class="placeholder-label">READY WHEN YOU ARE · 01</span><div class="placeholder-art" aria-hidden="true"><span class="placeholder-ring r1"></span><span class="placeholder-ring r2"></span><div class="placeholder-bars"><i style="height:44%"></i><i style="height:76%"></i><i style="height:58%"></i><i style="height:96%"></i><i style="height:65%"></i></div><span class="placeholder-spark">✦</span></div><h3>اینجا همه‌چیز جان می‌گیره!</h3><p>اطلاعات رو در پنل کناری وارد کن و روی «اجرای الگوریتم» بزن؛ هر مرحله با تصویر و توضیح برات نمایش داده می‌شه.</p><span class="placeholder-bottom">YOUR ALGORITHM, YOUR EXPERIMENT <span>↗</span></span></div></div>
+            <div id="execution" class="hidden">
+              <div class="result-top"><span>✦ نتیجه آزمایش</span><button type="button" class="result-copy" id="copyResultBtn" aria-label="کپی نتیجه">⧉ کپی نتیجه</button></div>
+              <div class="summary" id="result"></div>
+              <div class="step-area"><div class="step-heading"><div><span class="step-top-caption">INTERACTIVE TIMELINE</span><h3>مراحل اجرای الگوریتم</h3></div><span class="step-number" id="stepCount">۱ / ۱</span></div>
+                <div class="player"><button type="button" class="control" id="firstBtn" title="مرحله اول" aria-label="مرحله اول">⇤</button><button type="button" class="control" id="prevBtn" title="مرحله قبل" aria-label="مرحله قبل">‹</button><button type="button" class="control play-control" id="playBtn" title="پخش یا توقف" aria-label="پخش یا توقف">▶</button><div class="slider-wrap"><input id="stepSlider" type="range" min="0" max="0" value="0" aria-label="انتخاب مرحله"></div><button type="button" class="control" id="nextBtn" title="مرحله بعد" aria-label="مرحله بعد">›</button></div>
+                <div class="player-extras"><span>برای جابه‌جایی، از اسلایدر یا کلیدهای جهت‌دار استفاده کن.</span><label for="speedSelect">سرعت پخش <select id="speedSelect"><option value="1200">آرام</option><option value="650" selected>معمولی</option><option value="300">سریع</option></select></label></div>
+                <div class="step-description" id="stepDescription"></div>
+                <div class="viz" id="visualization"></div>
+              </div>
+              <div class="foot-actions"><p class="footnote" id="traceFootnote">مراحل اجرا با داده‌های ورودی فعلی ثبت شده‌اند.</p><button type="button" class="btn secondary" id="lastBtn">رفتن به نتیجه نهایی ⇤</button></div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><div class="footer-main"><div class="footer-logo">CHERRY<span>LAB.</span> <span class="footer-star">✳</span></div><p>یادگیری، وقتی قشنگ‌تر می‌شه که بتونی ببینیش.</p><a href="#top">برگشت به بالا ↑</a></div><div class="footer-bottom"><span>ساخته‌شده با HTML · CSS · JavaScript</span><span dir="ltr">DESIGNED TO MAKE LOGIC VISIBLE • 2026</span></div></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
